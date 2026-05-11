@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_getFileDrive",
+  "source_file": "utl-parsing-windows-and-linux-paths-into-components-in-wps-windows-and-linux.sas",
+  "source_blob_sha": "a282b51a330ecbb92c2c9230796c7a674185b8df",
+  "source_commit": "5a5f1c571ca66783184ff5d470a6eed235fb6a18",
+  "tier": "real_data",
+  "notes": "Macro library has no callers in the repo, so this bundle wraps the upstream getFileDrive macro in a small invocation using the documented test path (d:/groundtruth/production/utl/testing.sas). Algorithm body unchanged: %qscan(&pth,1,\":\"). The /des=\"...\" suffix from the original signature has been dropped (Jenner's macro processor doesn't yet accept it)."
+}

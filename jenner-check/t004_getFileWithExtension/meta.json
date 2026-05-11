@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_getFileWithExtension",
+  "source_file": "getFileWithExtension.sas",
+  "source_blob_sha": "b809c4f507d697c020af48f54d589c7308db0a14",
+  "source_commit": "5a5f1c571ca66783184ff5d470a6eed235fb6a18",
+  "tier": "real_data",
+  "notes": "Macro library has no callers in the repo, so this bundle wraps the upstream getFileWithExtension macro in a small invocation using the documented test path (d:/groundtruth/production/utl/testing.sas). The reverse + qscan + reverse algorithm is unchanged. The original wraps each intermediate in %qleft(...) to strip leading whitespace; this bundle drops those wrappers because the test path has no whitespace (and Jenner's macro processor doesn't currently expose %qleft). The /des=\"...\" suffix from the original signature has been dropped."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_getFileWithoutExtension",
+  "source_file": "getFileWithoutExtension.sas",
+  "source_blob_sha": "19d8919203a9588d05d52b2f84a5d92b60c041b1",
+  "source_commit": "5a5f1c571ca66783184ff5d470a6eed235fb6a18",
+  "tier": "real_data",
+  "notes": "Macro library has no callers in the repo, so this bundle wraps the upstream getFileWithoutExtension macro in a small invocation using the documented test path (d:/groundtruth/production/utl/testing.sas). Algorithm body unchanged: %qscan(&pth,-2,'./\\\\'). The /des=\"...\" suffix from the original signature has been dropped."
+}

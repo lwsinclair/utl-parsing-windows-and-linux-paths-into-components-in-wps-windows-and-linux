@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_getFileStem",
+  "source_file": "getFileStem.sas",
+  "source_blob_sha": "cb279d708126efa6fe860619c3f67ca26ea0cf54",
+  "source_commit": "5a5f1c571ca66783184ff5d470a6eed235fb6a18",
+  "tier": "real_data",
+  "notes": "Macro library has no callers in the repo, so this bundle wraps the upstream getFileStem macro in a small invocation using the documented test path (d:/groundtruth/production/utl/testing.sas). The reverse + qsubstr + reverse algorithm is unchanged. The upstream macro uses indexc(&revstr, '/\\\\') to handle both Linux and Windows separators; this bundle uses index(&revstr, '/') because the documented test path is forward-slash only, and Jenner's macro processor doesn't currently expose INDEXC. The /des=\"...\" suffix from the original signature has been dropped."
+}

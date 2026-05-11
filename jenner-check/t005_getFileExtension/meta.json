@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_getFileExtension",
+  "source_file": "getFileExtension.sas",
+  "source_blob_sha": "23062239f44f1e1829658afc919d29b437e3ee71",
+  "source_commit": "5a5f1c571ca66783184ff5d470a6eed235fb6a18",
+  "tier": "real_data",
+  "notes": "Macro library has no callers in the repo, so this bundle wraps the upstream getFileExtension macro in a small invocation using the documented test path (d:/groundtruth/production/utl/testing.sas). Algorithm body unchanged: %qscan(&pth,-1,'.'). The /des=\"...\" suffix from the original signature has been dropped."
+}
